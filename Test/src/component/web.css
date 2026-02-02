@@ -1,0 +1,353 @@
+/* ===============================
+   GLOBAL RESET
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f9faf9;
+  color: #1a2b1d;
+  overflow-x: hidden;
+}
+
+/* ===============================
+   NAVBAR
+================================ */
+.navbar {
+  background: #A0F1BD;
+  padding: 18px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-links a {
+  margin-right: 20px;
+  text-decoration: none;
+  font-size: 14px;
+  color: #1a2b1d;
+}
+
+/* Buttons */
+.btn-primary {
+  background: #335735;
+  color: #ffffff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-size: 13px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+/* ===============================
+   HERO SECTION
+================================ */
+.hero {
+  background: #58a071;
+  padding: 70px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.hero-img img {
+  width: 350px;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.2));
+}
+
+/* ===============================
+   SERVICES
+================================ */
+.services {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.services h2 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.services p {
+  font-size: 14px;
+}
+
+.service-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+.service-card {
+  background: #a0f1bd;
+  border-radius: 20px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 341px;
+  width: 870px;
+}
+
+.right-card {
+  margin-left: auto;
+}
+
+.service-text {
+  max-width: 50%;
+}
+
+.service-card h3 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.service-card p {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.service-tags span {
+  background: #ffffff;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-right: 10px;
+  border: 1px solid #dcdcdc;
+}
+
+.service-img img {
+  width: 260px;
+}
+
+/* ===============================
+   BREAK IMAGE
+================================ */
+.break-image {
+  width: 100%;
+  margin: 80px 0;
+}
+
+.full-image {
+  width: 100%;
+  display: block;
+}
+
+/* ===============================
+   TESTIMONIAL
+================================ */
+.testimonial-section {
+  padding: 90px 80px;
+}
+
+.testimonial-section h1 {
+  text-align: center;
+  font-size: 38px;
+  margin-bottom: 80px;
+}
+
+.testimonial-wrapper {
+  display: flex;
+}
+
+.testimonial-left {
+  width: 300px;
+}
+
+.job {
+  padding: 22px;
+  border-bottom: 1px solid #cfdccf;
+}
+
+.job.active {
+  background: #2f5529;
+  color: white;
+  border-radius: 6px;
+}
+
+.testimonial-line {
+  width: 1px;
+  background: #cfdccf;
+  margin: 0 70px;
+}
+
+.testimonial-right {
+  max-width: 520px;
+}
+
+.quote {
+  font-size: 22px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+/* ===============================
+   FINANCE SECTION
+================================ */
+.finance-section {
+  padding: 90px 70px;
+}
+
+.finance-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 80px;
+}
+
+.finance-top h1 {
+  font-size: 42px;
+  line-height: 1.2;
+  color: #2b4a2f;
+}
+
+.finance-desc {
+  max-width: 420px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #4f6b52;
+}
+
+.finance-cards {
+  display: flex;
+  gap: 60px;
+}
+
+.finance-card {
+  flex: 1;
+  padding-left: 25px;
+  border-left: 2px solid #cfe3cf;
+}
+
+.finance-icon {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.finance-card h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.finance-card span {
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.finance-card p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ===============================
+   CTA
+================================ */
+.cta-section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.cta-section h1 {
+  max-width: 650px;
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.cta-btn {
+  background: #2f5d2f;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+.footer {
+  background: #2f4f1f;
+  color: white;
+  padding: 40px 60px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 600px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .service-card {
+    width: 100%;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .finance-top {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .finance-cards {
+    flex-direction: column;
+  }
+
+  .footer-top,
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+}
